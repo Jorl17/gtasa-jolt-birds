@@ -25,11 +25,11 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 
 ## How it works
 
-**The problem.** For the game, the birds are people. The script of Project Birds puts each bird at its place in the air in every frame, and this clears the flag for standing on something. In Jolt Physics, a person who has been off the ground for a second, with nothing in the 3 m below, falls from a height and becomes a ragdoll. The birds have only 1 health, so they die.
+**The problem.** For the game, the birds are people. The script of [Project Birds](https://www.patreon.com/c/MrRealistic) puts each bird at its place in the air in every frame, and this clears the flag for standing on something. In [Jolt Physics](https://www.patreon.com/MrRealistic/posts/gta-trilogy-jolt-173433395), a person who has been off the ground for a second, with nothing in the 3 m below, falls from a height and becomes a ragdoll. The birds have only 1 health, so they die.
 
-**The fix.** Jolt Physics checks every person once per frame and leaves out people with a parachute. We make it leave out living birds too. A bird that was shot still falls as a ragdoll.
+**The fix.** [Jolt Physics](https://www.patreon.com/MrRealistic/posts/gta-trilogy-jolt-173433395) checks every person once per frame and leaves out people with a parachute. We make it leave out living birds too. A bird that was shot still falls as a ragdoll.
 
-We recognise the birds by the numbers of their models, 15334 to 15337 and 17977, as they are in `Project Birds/loader.txt`. We change Jolt Physics only in memory, and only in the build that is listed above. The log has a line for each bird that died, up to 40, with the cause.
+We recognise the birds by the numbers of their models, 15334 to 15337 and 17977, as they are in `Project Birds/loader.txt`. We change [Jolt Physics](https://www.patreon.com/MrRealistic/posts/gta-trilogy-jolt-173433395) only in memory, and only in the build that is listed above. The log has a line for each bird that died, up to 40, with the cause.
 
 ### Addresses in gta_sa.exe 1.0 US
 
@@ -50,7 +50,7 @@ The offsets count from the start of the loaded file:
 
 ## Build and tests
 
-Put the `bin` folder of llvm-mingw in `PATH` and run this in a shell such as Git Bash:
+Put the `bin` folder of [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) in `PATH` and run this in a shell such as [Git Bash](https://git-scm.com/downloads):
 
     sh build.sh
 
