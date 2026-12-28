@@ -29,7 +29,7 @@ I normally install my whole game with [App Recipes](https://github.com/Jorl17/ap
 
 **The fix.** [Jolt Physics](https://www.patreon.com/MrRealistic/posts/gta-trilogy-jolt-173433395) checks every person once per frame and leaves out people with a parachute. We make it leave out living birds too. A bird that was shot still falls as a ragdoll.
 
-We recognise the birds by the numbers of their models, 15334 to 15337 and 17977, as they are in `Project Birds/loader.txt`. We change [Jolt Physics](https://www.patreon.com/MrRealistic/posts/gta-trilogy-jolt-173433395) only in memory, and only in the build that is listed above. The log has a line for each bird that died, up to 40, with the cause.
+We recognise the birds by the numbers of their models, 15334 to 15337 and 17977, as they are in `Project Birds/loader.txt`. We change [Jolt Physics](https://www.patreon.com/MrRealistic/posts/gta-trilogy-jolt-173433395) only in memory, and only in the build that is listed above. In the log, there is a line for each bird that died, up to 40, with the cause.
 
 ### Addresses in gta_sa.exe 1.0 US
 
